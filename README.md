@@ -2,7 +2,7 @@
 
 A small Python program that writes one line to entry.txt. The line makes a call on AI stocks against Bitcoin over the next 12 months and gives the reason in the same sentence.
 
-> Bitcoin beats AI stocks over the next 12 months: AI earnings must outrun depreciation on perfection-priced capex, while deficits chase a Bitcoin supply that cannot expand.
+> AI stocks beat Bitcoin in a year: hyperscalers are captive renters of chips and power, paying tolls every day, while Bitcoin needs fresh volunteers to bid it up.
 
 Run it with:
 
