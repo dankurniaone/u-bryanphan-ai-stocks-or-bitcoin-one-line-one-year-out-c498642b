@@ -1,34 +1,26 @@
-#!/usr/bin/env python3
-"""Write the one-line entry to every output folder that accepts it."""
-
 import os
-from pathlib import Path
 
 LINE = (
-    "AI stocks beat Bitcoin in a year: hyperscalers are captive renters "
-    "of chips and power, paying tolls every day, while Bitcoin needs "
-    "fresh volunteers to bid it up."
+    "AI stocks beat Bitcoin over the next 12 months: buybacks shrink their "
+    "float, while miners mint 450 new Bitcoin a day, so the 'scarce' "
+    "asset is the one whose supply grows."
 )
 
 
-def write_entry() -> None:
-    candidates = []
+def write_entry():
+    targets = []
     env_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if env_dir:
-        candidates.append(Path(env_dir))
-    candidates.extend([Path("/output"), Path("./output")])
-
-    seen = set()
-    for folder in candidates:
-        key = str(folder)
-        if key in seen:
-            continue
-        seen.add(key)
+        targets.append(env_dir)
+    targets.append("/output")
+    targets.append(os.path.join(os.getcwd(), "output"))
+    for folder in targets:
         try:
-            folder.mkdir(parents=True, exist_ok=True)
-            (folder / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
+            os.makedirs(folder, exist_ok=True)
+            with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8") as f:
+                f.write(LINE)
         except OSError:
-            continue
+            pass
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
 # AI Stocks or Bitcoin: One Line, One Year Out
 
-A small Python program that writes one line to entry.txt. The line makes a call on AI stocks against Bitcoin over the next 12 months and gives the reason in the same sentence.
+A small Python program that writes one line to entry.txt. The line calls AI stocks against Bitcoin over the next 12 months and gives the reason in the same sentence. The call rests on supply: buybacks shrink the float on one side, miners add new coins on the other.
 
-> AI stocks beat Bitcoin in a year: hyperscalers are captive renters of chips and power, paying tolls every day, while Bitcoin needs fresh volunteers to bid it up.
+> AI stocks beat Bitcoin over the next 12 months: buybacks shrink their float, while miners mint 450 new Bitcoin a day, so the 'scarce' asset is the one whose supply grows.
 
 Run it with:
 
